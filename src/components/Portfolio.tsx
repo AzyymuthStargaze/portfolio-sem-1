@@ -102,14 +102,14 @@ export default function Portfolio() {
   {/* 02 — Nabiyyuna */}
   <a
     className="dini-card"
-    href="/docs/Nabiyyuna.pdf"
+    href="/docs/Nabiyuna.pdf"
     target="_blank"
     rel="noreferrer"
   >
     <span>02 / ARCHIVE</span>
     <div className="dini-media">
       <img
-        src="/images/nabiyyuna_preview.png"
+        src="/images/nabiyuna_preview.png"
         alt="Nabiyyuna Book Cover"
         className="dini-cover"
       />
