@@ -109,7 +109,7 @@ export default function Portfolio() {
     <span>02 / ARCHIVE</span>
     <div className="dini-media">
       <img
-        src="/images/nabiyyuna_preview.jpg"
+        src="/images/nabiyyuna_preview.png"
         alt="Nabiyyuna Book Cover"
         className="dini-cover"
       />
